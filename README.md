@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Ayushh077/leetcode-submission/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Ayushh077/leetcode-submission/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Ayushh077/leetcode-submission/tree/master/0242-valid-anagram) |
 | [2409-count-days-spent-together](https://github.com/Ayushh077/leetcode-submission/tree/master/2409-count-days-spent-together) |
@@ -99,9 +100,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Ayushh077/leetcode-submission/tree/master/0020-valid-parentheses) |
 | [0232-implement-queue-using-stacks](https://github.com/Ayushh077/leetcode-submission/tree/master/0232-implement-queue-using-stacks) |
 ## Queue
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Ayushh077/leetcode-submission/tree/master/0232-implement-queue-using-stacks) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Ayushh077/leetcode-submission/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
